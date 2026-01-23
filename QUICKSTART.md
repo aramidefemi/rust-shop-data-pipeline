@@ -1,4 +1,4 @@
-# Quick Start — For Reviewers & Hiring Managers
+# Quick Start — For Reviewers
 
 **This repo contains:** 
 A high-performance analytics engine that processes Shopify order CSVs (100k+ rows) in milliseconds, then serves interactive dashboards via a lightweight web API. 
